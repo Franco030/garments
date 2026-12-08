@@ -232,7 +232,7 @@ export function RequestSection({
                           setPhone(e.target.value);
                           if (errorMsg) setErrorMsg('');
                         }}
-                        placeholder="(555) 019-2834"
+                        placeholder="866 000 0000"
                         className="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-11 pr-gutter-md py-3 font-body text-body-lg text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary tabular-nums"
                       />
                     </div>
@@ -349,7 +349,7 @@ export function RequestSection({
               </h3>
             </header>
             <p className="font-body text-body-md md:text-body-lg text-light-on-surface-variant">
-              Envía por mensaje una foto rápida de tu prenda o de la tarea en tu departamento, o llama
+              Envía por mensaje una foto rápida de tu prenda o de la tarea en tu casa, o llama
               directamente en horario del taller.
             </p>
             <div className="flex flex-col gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant">
@@ -395,7 +395,7 @@ export function RequestSection({
                   Zona de servicio
                 </span>
                 <span className="font-body text-body-md text-light-on-surface">
-                  Midtown y Westside
+                  Monclova y Frontera, Coah.
                 </span>
               </div>
             </div>

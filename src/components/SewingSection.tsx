@@ -28,7 +28,7 @@ export function SewingSection({ onSelectJob }: SewingSectionProps) {
           </h2>
           <p className="font-body text-body-md md:text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
             Haz que la ropa que ya tienes te quede bien y dure más. Déjala en mi taller o
-            coordina una recolección rápida en el lobby de tu edificio.
+            coordina una recolección rápida a domicilio.
           </p>
         </div>
 

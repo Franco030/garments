@@ -11,7 +11,7 @@ export function ApartmentSection({ onSelectJob }: ApartmentSectionProps) {
       <div className="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-lg md:gap-0">
         <div className="border-t border-light-outline-variant pt-gutter-md md:pt-gutter-lg md:mb-gutter-xl flex items-baseline justify-between gap-4">
           <span className="font-body text-label-sm uppercase text-light-on-surface-variant">
-            02 · Ayuda en casa y departamento
+            02 · Ayuda en casa
           </span>
           <span className="font-body text-label-sm text-light-on-surface-variant text-right">
             <span className="md:hidden">Herramientas incluidas</span>
@@ -25,7 +25,7 @@ export function ApartmentSection({ onSelectJob }: ApartmentSectionProps) {
               Trabajos en casa
             </h2>
             <p className="font-body text-body-md md:text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
-              Pequeñas tareas en tu departamento que no necesitan un gran contratista, solo a alguien
+              Pequeñas tareas en tu casa que no necesitan un gran contratista, solo a alguien
               confiable que llegue a tiempo y con las herramientas correctas.
             </p>
           </div>
@@ -40,7 +40,7 @@ export function ApartmentSection({ onSelectJob }: ApartmentSectionProps) {
                 fallbackBgClass="bg-wash-mint"
               />
               <figcaption className="hidden md:block font-body text-label-sm text-light-on-surface-variant">
-                Trabajo limpio y amigable para inquilinos, sin dejar polvo ni daños en las paredes.
+                Trabajo limpio y cuidadoso, sin dejar polvo ni daños en las paredes.
               </figcaption>
             </figure>
           </div>
@@ -71,7 +71,7 @@ export function ApartmentSection({ onSelectJob }: ApartmentSectionProps) {
 
             <button
               type="button"
-              onClick={() => onSelectJob('Armado de muebles')}
+              onClick={() => onSelectJob('Repisas y colgados')}
               className="w-full md:w-auto inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-3 font-body text-label-lg transition-colors duration-100 ease-out hover:bg-light-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary whitespace-nowrap"
             >
               Solicitar trabajo en casa

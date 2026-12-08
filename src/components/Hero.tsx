@@ -19,9 +19,9 @@ export function Hero({ onRequestClick }: HeroProps) {
             tu casa en orden.
           </h1>
           <p className="font-body text-body-md md:text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
-            Costura de barrio y ayuda práctica en tu departamento, de una sola persona de confianza.
-            Desde acortar pantalones, arreglar cierres y convertir vestidos en playeras hasta colgar
-            repisas y armar muebles.
+            Costura de barrio y ayuda práctica en tu casa, de una sola persona de confianza. Desde
+            acortar pantalones, arreglar cierres y convertir vestidos en playeras hasta colgar
+            repisas y hacer pequeñas reparaciones.
           </p>
           <div className="w-full md:w-auto flex flex-col md:flex-row md:flex-wrap items-stretch md:items-center gap-gutter-sm md:gap-gutter-md md:pt-gutter-xs">
             <a
@@ -53,9 +53,9 @@ export function Hero({ onRequestClick }: HeroProps) {
               fallbackBgClass="bg-wash-butter"
             />
             <figcaption className="font-body text-label-sm text-light-on-surface-variant">
-              <span className="md:hidden">Atendemos departamentos en Midtown y Westside.</span>
+              <span className="md:hidden">Atendemos Monclova y Frontera, Coahuila.</span>
               <span className="hidden md:inline">
-                Recolección, entrega o ayuda a domicilio en Midtown y Westside.
+                Recolección, entrega o ayuda a domicilio en Monclova y Frontera, Coahuila.
               </span>
             </figcaption>
           </figure>
