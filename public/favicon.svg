@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- fondo -->
+  <rect width="64" height="64" rx="14" fill="#F6E6E0"/>
+
+  <!-- hilo -->
+  <path d="M9 14 C 18 4, 26 22, 34 12 S 50 6, 56 16" fill="none" stroke="#D98E7E" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- hojas de las tijeras -->
+  <path d="M24.5 43 L46.5 18 L49 20.5 L28 46 Z" fill="#1D1B1A"/>
+  <path d="M39.5 43 L17.5 18 L15 20.5 L36 46 Z" fill="#1D1B1A"/>
+
+  <!-- aros -->
+  <circle cx="21.5" cy="50" r="6.5" fill="none" stroke="#1D1B1A" stroke-width="4"/>
+  <circle cx="42.5" cy="50" r="6.5" fill="none" stroke="#1D1B1A" stroke-width="4"/>
+
+  <!-- tornillo dorado -->
+  <circle cx="32" cy="34.5" r="2.6" fill="#C9A24F"/>
+</svg>
