@@ -130,7 +130,7 @@ export function RequestSection({
     <section id="request-form" className="max-w-6xl mx-auto px-gutter-lg py-gutter-xl md:py-section">
       <div className="hidden md:flex border-t border-light-outline-variant pt-gutter-lg mb-gutter-xl items-baseline justify-between gap-4">
         <span className="font-body text-label-sm uppercase text-light-on-surface-variant">
-          03 · Agenda o llama
+          02 · Agenda o llama
         </span>
         <span className="font-body text-label-sm text-light-on-surface-variant">
           Respuesta el mismo día por llamada o mensaje
@@ -349,8 +349,8 @@ export function RequestSection({
               </h3>
             </header>
             <p className="font-body text-body-md md:text-body-lg text-light-on-surface-variant">
-              Envía por mensaje una foto rápida de tu prenda o de la tarea en tu casa, o llama
-              directamente en horario del taller.
+              Envía por mensaje una foto rápida de tu prenda, o llama directamente en horario del
+              taller.
             </p>
             <div className="flex flex-col gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant">
               <div className="flex items-center justify-between gap-2 py-gutter-xs">

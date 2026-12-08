@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { ApartmentSection } from './components/ApartmentSection';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
@@ -32,7 +31,6 @@ export default function App() {
 
       <main>
         <SewingSection onSelectJob={(job) => handleSelectJobAndScroll(job)} />
-        <ApartmentSection onSelectJob={(job) => handleSelectJobAndScroll(job)} />
         <RequestSection
           selectedJob={selectedJob}
           onSelectJob={setSelectedJob}

@@ -16,12 +16,11 @@ export function Hero({ onRequestClick }: HeroProps) {
           <h1 className="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
             Tu ropa arreglada,
             <br />
-            tu casa en orden.
+            a tu medida.
           </h1>
           <p className="font-body text-body-md md:text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
-            Costura de barrio y ayuda práctica en tu casa, de una sola persona de confianza. Desde
-            acortar pantalones, arreglar cierres y convertir vestidos en playeras hasta colgar
-            repisas y hacer pequeñas reparaciones.
+            Costura y arreglos de ropa con una persona de confianza. Acortamos pantalones y faldas,
+            arreglamos cierres, ajustamos cinturas y mangas, y convertimos vestidos en playeras.
           </p>
           <div className="w-full md:w-auto flex flex-col md:flex-row md:flex-wrap items-stretch md:items-center gap-gutter-sm md:gap-gutter-md md:pt-gutter-xs">
             <a
@@ -55,7 +54,7 @@ export function Hero({ onRequestClick }: HeroProps) {
             <figcaption className="font-body text-label-sm text-light-on-surface-variant">
               <span className="md:hidden">Atendemos Monclova y Frontera, Coahuila.</span>
               <span className="hidden md:inline">
-                Recolección, entrega o ayuda a domicilio en Monclova y Frontera, Coahuila.
+                Recolección y entrega a domicilio en Monclova y Frontera, Coahuila.
               </span>
             </figcaption>
           </figure>

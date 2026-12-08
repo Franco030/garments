@@ -10,7 +10,7 @@ export function Header() {
           className="font-headline text-title-md md:text-headline-md text-light-on-surface whitespace-nowrap shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm"
         >
           <span className="md:hidden">Fer&apos;s Taller</span>
-          <span className="hidden md:inline">Fer&apos;s Taller y Ayuda en Casa</span>
+          <span className="hidden md:inline">Fer&apos;s Taller de Costura</span>
         </a>
 
         <nav
@@ -22,12 +22,6 @@ export function Header() {
             className="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:underline underline-offset-4 transition-colors duration-100 ease-out whitespace-nowrap shrink-0"
           >
             Costura y arreglos
-          </a>
-          <a
-            href="#apartment"
-            className="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:underline underline-offset-4 transition-colors duration-100 ease-out whitespace-nowrap shrink-0"
-          >
-            Trabajos en casa
           </a>
           <a
             href="#request-form"
